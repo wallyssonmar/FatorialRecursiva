@@ -1,0 +1,14 @@
+D:\Estudos\faculdade\FatorialRecursivo\FatorialRecursivo\bin\Debug\net9.0\FatorialRecursivo.exe
+D:\Estudos\faculdade\FatorialRecursivo\FatorialRecursivo\bin\Debug\net9.0\FatorialRecursivo.deps.json
+D:\Estudos\faculdade\FatorialRecursivo\FatorialRecursivo\bin\Debug\net9.0\FatorialRecursivo.runtimeconfig.json
+D:\Estudos\faculdade\FatorialRecursivo\FatorialRecursivo\bin\Debug\net9.0\FatorialRecursivo.dll
+D:\Estudos\faculdade\FatorialRecursivo\FatorialRecursivo\bin\Debug\net9.0\FatorialRecursivo.pdb
+D:\Estudos\faculdade\FatorialRecursivo\FatorialRecursivo\obj\Debug\net9.0\FatorialRecursivo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Estudos\faculdade\FatorialRecursivo\FatorialRecursivo\obj\Debug\net9.0\FatorialRecursivo.AssemblyInfoInputs.cache
+D:\Estudos\faculdade\FatorialRecursivo\FatorialRecursivo\obj\Debug\net9.0\FatorialRecursivo.AssemblyInfo.cs
+D:\Estudos\faculdade\FatorialRecursivo\FatorialRecursivo\obj\Debug\net9.0\FatorialRecursivo.csproj.CoreCompileInputs.cache
+D:\Estudos\faculdade\FatorialRecursivo\FatorialRecursivo\obj\Debug\net9.0\FatorialRecursivo.dll
+D:\Estudos\faculdade\FatorialRecursivo\FatorialRecursivo\obj\Debug\net9.0\refint\FatorialRecursivo.dll
+D:\Estudos\faculdade\FatorialRecursivo\FatorialRecursivo\obj\Debug\net9.0\FatorialRecursivo.pdb
+D:\Estudos\faculdade\FatorialRecursivo\FatorialRecursivo\obj\Debug\net9.0\FatorialRecursivo.genruntimeconfig.cache
+D:\Estudos\faculdade\FatorialRecursivo\FatorialRecursivo\obj\Debug\net9.0\ref\FatorialRecursivo.dll
